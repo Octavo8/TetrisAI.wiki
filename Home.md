@@ -12,7 +12,13 @@ Assuming the AI decides a single move - a Move is a rotation (0,1,2,3) and a tra
 The AI thus has 12 moves to choose from in any given interval. Choice is made by rating each move and picking the highest rated move (as rated by the AI according to a random algorithm).
 
 What inputs does the AI have: The deadgrid + it's own piece
-How does the AI decide to rate a move:
+
+How does the AI decide to rate a move (i.e. what is the algorithm?)
+
+Approach 1: Pure maths, as in my Evolution program, iterate over neurons which execute operations on memory spaces. Multiple neurons allows for multiple layers of processing. Not sure if this is a viable path to a proper Tetris AI.
+
+Approach 2: Define characteristics which the AI can measure and attempt to improve (flatness?) This feels cheaty, because the AI is being given extra context (i.e. what is "flat")
+
 
 
  
