@@ -1,0 +1,15 @@
+Note - the idea of creating an bot to play tetris using a genetic algorithm comes from Zingers-ZA
+
+Things to tackle (from my point of view)
+- An objective way of scoring a finished game beyond simply lines cleared, as the AI will need to be able to improve in increments smaller than clearing a whole line. 
+Deduct 1 point per empty tile in the deadgrid. Cleared line = some multiple of the worth of a full deadgrid.
+- Rethink how the AI determines what to do.
+
+What can the AI do in any given interval? Decide a single move, or decide where to place a block (sequence of moves)?
+The only move that is of any consequence to the score/fitness is the final move before the block freezes and becomes part of the deadgrid, thus prior moves are inconsequential.
+
+Assuming the AI decides a single move - a Move is a rotation (0,1,2,3) and a translation (left, right, no move).
+
+What inputs does the AI have.
+
+ 
