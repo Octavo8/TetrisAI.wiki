@@ -9,7 +9,10 @@ What can the AI do in any given interval? Decide a single move, or decide where 
 The only move that is of any consequence to the score/fitness is the final move before the block freezes and becomes part of the deadgrid, thus prior moves are inconsequential.
 
 Assuming the AI decides a single move - a Move is a rotation (0,1,2,3) and a translation (left, right, no move).
+The AI thus has 12 moves to choose from in any given interval. Choice is made by rating each move and picking the highest rated move (as rated by the AI according to a random algorithm).
 
-What inputs does the AI have.
+What inputs does the AI have: The deadgrid + it's own piece
+How does the AI decide to rate a move:
+
 
  
