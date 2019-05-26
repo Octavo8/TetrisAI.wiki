@@ -1,7 +1,12 @@
 Note - the idea of creating an bot to play tetris using a genetic algorithm comes from Zingers-ZA
 
 Check out the "Simplify" branch for the latest WIP. 
+
 CURRENT STATUS: BOT MAKES RANDOM MOVES
+
+The current encapsulation is sloppy. Suggest next thing to tackle is to refactor TetBrain to be a single AI, properly encapsulated and abstract the Population/Evolutionary code into a higher-level class (TetBrainPop?) This should allow for refactoring to fix the event-subscription issues with the current code.
+
+Adding blocks that hit the bottom to the deadgrid is throwing an OOB exception 50% of the time. Suspect this has to do with when TetBrain moves the block, but needs investigation. That code should be bulletproof. (UNIT TESTING WOULD HAVE CAUGHT THIS)
 
 Things to tackle (from my point of view)
 - An objective way of scoring a finished game beyond simply lines cleared, as the AI will need to be able to improve in increments smaller than clearing a whole line. 
